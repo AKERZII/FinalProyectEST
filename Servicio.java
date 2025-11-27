@@ -1,5 +1,4 @@
 //En este archivo se verán datos de los servicios como los nomnbres y sus respectivos precios
-// Servicio.java
 public class Servicio {
     private String nombre;
     private int precio;

@@ -1,5 +1,3 @@
-//En este archivo se manejaran la lista de servicios asociados a un cliente
-// ListaServicios.java
 public class ListaServicios {
     private NodoServicio inicio;
     private int size;
@@ -69,8 +67,9 @@ public class ListaServicios {
         return aux.servicio;
     }
 
-    public int totalPrecio() {
-        int total = 0;
+    // <-- CORREGIDO: ahora double
+    public double totalPrecio() {
+        double total = 0.0;
         NodoServicio aux = inicio;
         while (aux != null) {
             total += aux.servicio.getPrecio();
@@ -105,3 +104,4 @@ class NodoServicio {
     NodoServicio sig;
     public NodoServicio(Servicio s) { servicio = s; sig = null; }
 }
+

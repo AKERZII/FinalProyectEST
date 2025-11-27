@@ -1,5 +1,5 @@
 //En este archivo se verán cosas simples como la declaración int de día, mes y año
-// Fecha.java
+
 public class Fecha implements Comparable<Fecha> {
     private int dia;
     private int mes;

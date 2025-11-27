@@ -1,5 +1,5 @@
 //En este archivo se verán datos del cliente como lo serán: Nombre, Fecha de Registro, Dirección, boolean entregaDomicilio y una lista propia de servicios
-// Cliente.java
+
 public class Cliente {
     private static int siguienteId = 0;
 

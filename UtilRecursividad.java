@@ -1,5 +1,5 @@
 //En este archivo se manejara alguna función recursiva
-// UtilRecursividad.java
+
 public class UtilRecursividad {
 
     // suma recursiva de precios en un arreglo de servicios
@@ -14,6 +14,4 @@ public class UtilRecursividad {
         if (arr[index].getNombre().equalsIgnoreCase(nombre)) return index;
         return busquedaRecursivaPorNombre(arr, nombre, index + 1);
     }
-
-    // ejemplo recursivo sobre ListaClientes (muestra recursiva ya está en ListaClientes)
 }
