@@ -1,0 +1,37 @@
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Directorios de compilación / build
+/target/
+/out/
+/bin/
+/build/
+/dist/
+
+# Registros
+*.log
+
+# Entornos de desarrollo (IDE)
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+nbproject/private/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales
+*.tmp
+*.swp
+*~
