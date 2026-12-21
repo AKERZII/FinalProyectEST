@@ -1,5 +1,4 @@
 //En este archivo se manejaran la lista de servicios asociados a un cliente
-// ListaServicios.java
 public class ListaServicios {
     private NodoServicio inicio;
     private int size;
@@ -98,10 +97,15 @@ public class ListaServicios {
     }
 
     public int size() { return size; }
-}
 
-class NodoServicio {
-    Servicio servicio;
-    NodoServicio sig;
-    public NodoServicio(Servicio s) { servicio = s; sig = null; }
+    // Devuelve una copia independiente de la lista (los servicios son inmutables).
+    public ListaServicios copiar() {
+        ListaServicios copia = new ListaServicios();
+        NodoServicio aux = inicio;
+        while (aux != null) {
+            copia.agregar(aux.servicio);
+            aux = aux.sig;
+        }
+        return copia;
+    }
 }

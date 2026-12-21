@@ -1,8 +1,8 @@
 //En este archivo se manejaran ordenamientos por burbuja o inserción para ordenar a los clientes por nombre
-// UtilOrdenamiento.java
+
 public class UtilOrdenamiento {
 
-    // insertion sort por nombre (alfabético, A-Z)
+    // insertion sort por nombre
     public static void ordenarPorNombre(Cliente[] arr) {
         for (int i = 1; i < arr.length; i++) {
             Cliente key = arr[i];

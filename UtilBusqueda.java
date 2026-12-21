@@ -1,5 +1,4 @@
 //En este archivo se implementará la búsqueda lineal y binaria para realizar las diferentes búsquedas requeridas
-// UtilBusqueda.java
 public class UtilBusqueda {
 
     // búsqueda lineal por nombre en arreglo

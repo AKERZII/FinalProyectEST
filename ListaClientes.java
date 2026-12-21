@@ -1,5 +1,4 @@
 //En este archivo se verá la lista de los clientes, utilizando métodos CRUD como lo son: agregarCliente(), eliminarCliente(), buscarClientePorID(), mostrarClientes() y obtenerCliente(int idx)
-// ListaClientes.java
 public class ListaClientes {
     private NodoCliente inicio;
     private int size;
@@ -99,7 +98,6 @@ public class ListaClientes {
         for (Cliente c : arr) agregar(c);
     }
 
-    // intercambiar por índices (útil si no se quiere usar toArray/fromArray)
     public void intercambiar(int i, int j) {
         if (i < 0 || j < 0 || i >= size || j >= size) return;
         Cliente c1 = obtener(i);
@@ -116,10 +114,4 @@ public class ListaClientes {
     }
 
     public int size() { return size; }
-}
-
-class NodoCliente {
-    Cliente cliente;
-    NodoCliente sig;
-    public NodoCliente(Cliente c) { cliente = c; sig = null; }
 }
